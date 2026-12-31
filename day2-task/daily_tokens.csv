@@ -1,0 +1,7 @@
+model,form,tokens_per_day
+Qwen/Qwen2.5-0.5B-Instruct,english,1360
+Qwen/Qwen2.5-0.5B-Instruct,roman_urdu,2380
+Qwen/Qwen2.5-0.5B-Instruct,urdu,4210
+gpt2,english,1360
+gpt2,roman_urdu,2600
+gpt2,urdu,7870

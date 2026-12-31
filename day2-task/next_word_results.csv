@@ -1,0 +1,16 @@
+﻿prompt,rank,next_token,probability_%
+The price of this shirt is,1, $,20.3
+The price of this shirt is,2, ,17.9
+The price of this shirt is,3, reduced,8.4
+The price of this shirt is,4, going,8.4
+The price of this shirt is,5, now,7.0
+Mera order abhi tak,1,",",8.2
+Mera order abhi tak,2, k,4.4
+Mera order abhi tak,3, a,3.9
+Mera order abhi tak,4, ,3.4
+Mera order abhi tak,5, h,2.6
+آپ کی دکان,1, ,13.7
+آپ کی دکان,2,ی,6.1
+آپ کی دکان,3, ا,5.7
+آپ کی دکان,4, ک,3.9
+آپ کی دکان,5, ب,3.7

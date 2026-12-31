@@ -1,0 +1,121 @@
+﻿file,model,sentence,form,text,tokens
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,1,english,What is the price of this shirt?,8
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,1,roman_urdu,Is shirt ki qeemat kya hai?,10
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,1,urdu,اس قمیض کی قیمت کیا ہے؟,17
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,2,english,Do you have this in a large size?,9
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,2,roman_urdu,Kya yeh bare size mein hai?,9
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,2,urdu,کیا یہ بڑے سائز میں ہے؟,18
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,3,english,When will my order arrive?,6
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,3,roman_urdu,Mera order kab aaye ga?,8
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,3,urdu,میرا آرڈر کب آئے گا؟,16
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,4,english,Is home delivery free?,5
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,4,roman_urdu,Kya home delivery muft hai?,8
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,4,urdu,کیا ہوم ڈیلیوری مفت ہے؟,19
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,5,english,I want to return this dress.,7
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,5,roman_urdu,Mujhe yeh jora wapas karna hai.,13
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,5,urdu,مجھے یہ جوڑا واپس کرنا ہے۔,20
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,6,english,The colour is different from the picture.,8
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,6,roman_urdu,Rang tasveer se mukhtalif hai.,13
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,6,urdu,رنگ تصویر سے مختلف ہے۔,12
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,7,english,What time does the shop open?,7
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,7,roman_urdu,Dukaan kitne baje khulti hai?,11
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,7,urdu,دکان کتنے بجے کھلتی ہے؟,17
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,8,english,Can I pay on delivery?,6
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,8,roman_urdu,Kya main delivery par paise de sakti hoon?,14
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,8,urdu,کیا میں ڈیلیوری پر پیسے دے سکتی ہوں؟,30
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,9,english,Please send me more designs.,6
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,9,roman_urdu,Mujhe aur design bhejein.,10
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,9,urdu,مجھے اور ڈیزائن بھیجیں۔,17
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,10,english,Thank you for your help.,6
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,10,roman_urdu,Aap ki madad ka shukriya.,11
+sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,10,urdu,آپ کی مدد کا شکریہ۔,14
+sentences.csv,gpt2,1,english,What is the price of this shirt?,8
+sentences.csv,gpt2,1,roman_urdu,Is shirt ki qeemat kya hai?,11
+sentences.csv,gpt2,1,urdu,اس قمیض کی قیمت کیا ہے؟,33
+sentences.csv,gpt2,2,english,Do you have this in a large size?,9
+sentences.csv,gpt2,2,roman_urdu,Kya yeh bare size mein hai?,11
+sentences.csv,gpt2,2,urdu,کیا یہ بڑے سائز میں ہے؟,34
+sentences.csv,gpt2,3,english,When will my order arrive?,6
+sentences.csv,gpt2,3,roman_urdu,Mera order kab aaye ga?,9
+sentences.csv,gpt2,3,urdu,میرا آرڈر کب آئے گا؟,27
+sentences.csv,gpt2,4,english,Is home delivery free?,5
+sentences.csv,gpt2,4,roman_urdu,Kya home delivery muft hai?,9
+sentences.csv,gpt2,4,urdu,کیا ہوم ڈیلیوری مفت ہے؟,33
+sentences.csv,gpt2,5,english,I want to return this dress.,7
+sentences.csv,gpt2,5,roman_urdu,Mujhe yeh jora wapas karna hai.,15
+sentences.csv,gpt2,5,urdu,مجھے یہ جوڑا واپس کرنا ہے۔,36
+sentences.csv,gpt2,6,english,The colour is different from the picture.,8
+sentences.csv,gpt2,6,roman_urdu,Rang tasveer se mukhtalif hai.,15
+sentences.csv,gpt2,6,urdu,رنگ تصویر سے مختلف ہے۔,30
+sentences.csv,gpt2,7,english,What time does the shop open?,7
+sentences.csv,gpt2,7,roman_urdu,Dukaan kitne baje khulti hai?,14
+sentences.csv,gpt2,7,urdu,دکان کتنے بجے کھلتی ہے؟,34
+sentences.csv,gpt2,8,english,Can I pay on delivery?,6
+sentences.csv,gpt2,8,roman_urdu,Kya main delivery par paise de sakti hoon?,14
+sentences.csv,gpt2,8,urdu,کیا میں ڈیلیوری پر پیسے دے سکتی ہوں؟,51
+sentences.csv,gpt2,9,english,Please send me more designs.,6
+sentences.csv,gpt2,9,roman_urdu,Mujhe aur design bhejein.,10
+sentences.csv,gpt2,9,urdu,مجھے اور ڈیزائن بھیجیں۔,35
+sentences.csv,gpt2,10,english,Thank you for your help.,6
+sentences.csv,gpt2,10,roman_urdu,Aap ki madad ka shukriya.,11
+sentences.csv,gpt2,10,urdu,آپ کی مدد کا شکریہ۔,27
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,1,english,My internet has not been working since morning.,9
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,1,roman_urdu,Mera internet subah se kaam nahi kar raha.,14
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,1,urdu,میرا انٹرنیٹ صبح سے کام نہیں کر رہا۔,24
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,2,english,I was charged twice for the same order.,9
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,2,roman_urdu,Mujh se aik hi order ke do baar paise kaate gaye.,19
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,2,urdu,مجھ سے ایک ہی آرڈر کے دو بار پیسے کاٹے گئے۔,33
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,3,english,I forgot my password.,5
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,3,roman_urdu,Main apna password bhool gaya hoon.,11
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,3,urdu,میں اپنا پاس ورڈ بھول گیا ہوں۔,23
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,4,english,My parcel arrived damaged.,5
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,4,roman_urdu,Mera parcel kharab halat mein mila.,12
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,4,urdu,میرا پارسل خراب حالت میں ملا۔,16
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,5,english,When will I get my refund?,7
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,5,roman_urdu,Mujhe mere paise wapas kab milenge?,12
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,5,urdu,مجھے میرے پیسے واپس کب ملیں گے؟,23
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,6,english,The app keeps closing on my phone.,8
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,6,roman_urdu,App mere phone par baar baar band ho jati hai.,14
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,6,urdu,ایپ میرے فون پر بار بار بند ہو جاتی ہے۔,25
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,7,english,I want to cancel my booking.,7
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,7,roman_urdu,Main apni booking cancel karna chahta hoon.,12
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,7,urdu,میں اپنی بکنگ منسوخ کرنا چاہتا ہوں۔,27
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,8,english,Nobody is answering my calls.,6
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,8,roman_urdu,Koi meri call ka jawab nahi de raha.,14
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,8,urdu,کوئی میری کال کا جواب نہیں دے رہا۔,23
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,9,english,Please change my delivery address.,6
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,9,roman_urdu,Meherbani kar ke mera delivery address badal dein.,14
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,9,urdu,مہربانی کر کے میرا ڈیلیوری ایڈریس بدل دیں۔,31
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,10,english,The problem is solved now.,6
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,10,roman_urdu,Ab masla hal ho gaya hai.,9
+sample_sentences.csv,Qwen/Qwen2.5-0.5B-Instruct,10,urdu,اب مسئلہ حل ہو گیا ہے۔,16
+sample_sentences.csv,gpt2,1,english,My internet has not been working since morning.,9
+sample_sentences.csv,gpt2,1,roman_urdu,Mera internet subah se kaam nahi kar raha.,15
+sample_sentences.csv,gpt2,1,urdu,میرا انٹرنیٹ صبح سے کام نہیں کر رہا۔,49
+sample_sentences.csv,gpt2,2,english,I was charged twice for the same order.,9
+sample_sentences.csv,gpt2,2,roman_urdu,Mujh se aik hi order ke do baar paise kaate gaye.,19
+sample_sentences.csv,gpt2,2,urdu,مجھ سے ایک ہی آرڈر کے دو بار پیسے کاٹے گئے۔,62
+sample_sentences.csv,gpt2,3,english,I forgot my password.,5
+sample_sentences.csv,gpt2,3,roman_urdu,Main apna password bhool gaya hoon.,12
+sample_sentences.csv,gpt2,3,urdu,میں اپنا پاس ورڈ بھول گیا ہوں۔,39
+sample_sentences.csv,gpt2,4,english,My parcel arrived damaged.,5
+sample_sentences.csv,gpt2,4,roman_urdu,Mera parcel kharab halat mein mila.,13
+sample_sentences.csv,gpt2,4,urdu,میرا پارسل خراب حالت میں ملا۔,30
+sample_sentences.csv,gpt2,5,english,When will I get my refund?,7
+sample_sentences.csv,gpt2,5,roman_urdu,Mujhe mere paise wapas kab milenge?,14
+sample_sentences.csv,gpt2,5,urdu,مجھے میرے پیسے واپس کب ملیں گے؟,42
+sample_sentences.csv,gpt2,6,english,The app keeps closing on my phone.,8
+sample_sentences.csv,gpt2,6,roman_urdu,App mere phone par baar baar band ho jati hai.,15
+sample_sentences.csv,gpt2,6,urdu,ایپ میرے فون پر بار بار بند ہو جاتی ہے۔,47
+sample_sentences.csv,gpt2,7,english,I want to cancel my booking.,7
+sample_sentences.csv,gpt2,7,roman_urdu,Main apni booking cancel karna chahta hoon.,13
+sample_sentences.csv,gpt2,7,urdu,میں اپنی بکنگ منسوخ کرنا چاہتا ہوں۔,47
+sample_sentences.csv,gpt2,8,english,Nobody is answering my calls.,6
+sample_sentences.csv,gpt2,8,roman_urdu,Koi meri call ka jawab nahi de raha.,14
+sample_sentences.csv,gpt2,8,urdu,کوئی میری کال کا جواب نہیں دے رہا۔,45
+sample_sentences.csv,gpt2,9,english,Please change my delivery address.,6
+sample_sentences.csv,gpt2,9,roman_urdu,Meherbani kar ke mera delivery address badal dein.,16
+sample_sentences.csv,gpt2,9,urdu,مہربانی کر کے میرا ڈیلیوری ایڈریس بدل دیں۔,57
+sample_sentences.csv,gpt2,10,english,The problem is solved now.,6
+sample_sentences.csv,gpt2,10,roman_urdu,Ab masla hal ho gaya hai.,10
+sample_sentences.csv,gpt2,10,urdu,اب مسئلہ حل ہو گیا ہے۔,29
