@@ -1,0 +1,378 @@
+{
+  "first_answers": [
+    {
+      "model": "2B",
+      "question": "How can a small bakery reduce daily food waste without running out of popular items?",
+      "answer": "Reducing food waste in a small bakery without sacrificing sales is all about **strategic inventory management** and **flexible menu planning**. The goal is to keep popular items in stock while ensuring you never run out of anything that might sell well.\n\nHere is a comprehensive strategy tailored for a small bakery:\n\n### 1. Master the \"Sell-By\" and \"Best-By\" Dates\nThis is the most common cause of waste. Small bakeries often buy large quantities of flour, sugar, or bulk ingredients and forget to track expiration dates.\n*   **The Rule:** Never sell past the \"Best-By\" date. If a product is past its date, it is not just bad for you; it is a liability for your customers.\n*   **The Fix:** Implement a strict \"First-In, First-Out\" (FIFO) system. When you restock, always put the newest items on the shelf first.\n*   **The Hack:** Create a \"Sell-Through\" calendar. If you know a specific batch of cookies will sell out in 3 days, order a smaller quantity of that specific dough or ingredient immediately to avoid the risk of spoilage.\n\n### 2. Implement a \"Menu Rotation\" System\nInstead of having a static menu where items sit on the shelf for weeks, rotate your offerings daily or weekly.\n*   **Daily Swaps:** If you sell out of a popular item (e.g., chocolate chip",
+      "time_s": 121.84,
+      "new_tokens": 300,
+      "tokens_per_s": 2.5,
+      "hit_length_limit": true
+    },
+    {
+      "model": "4B",
+      "question": "How can a small bakery reduce daily food waste without running out of popular items?",
+      "answer": "Reducing food waste in a small bakery while maintaining inventory levels for popular items requires a delicate balance between **demand forecasting**, **operational efficiency**, and **strategic waste management**.\n\nHere is a comprehensive strategy tailored for a small bakery:\n\n### 1. Master Demand Forecasting\nThe most effective way to prevent waste is to bake only what is likely to be sold.\n*   **Analyze Sales Data**: Review the past 3–6 months of sales data to identify trends. Are certain items seasonal? Do they sell more on weekends?\n*   **Implement a \"Bake-Forward\" System**: Instead of baking everything at once, bake items 2–3 days in advance based on historical data, then adjust daily based on actual sales from the previous day.\n*   **The \"Popularity\" Buffer**: For your top-selling items, keep a slightly higher safety stock (e.g., 10–15% extra) to avoid stockouts, but strictly monitor the expiration window. If the safety stock isn't moving, reduce the next day's batch immediately.\n\n### 2. Optimize Production Schedules\nSmall bakeries often suffer from \"batching,\" where they make too much of one item to save time, leading to spoilage.\n*   **Just-in-Time (JIT) Baking**: Try to bake items closer to the opening time rather than overnight. This reduces the time items sit on the shelf before being sold",
+      "time_s": 112.86,
+      "new_tokens": 300,
+      "tokens_per_s": 2.7,
+      "hit_length_limit": true
+    }
+  ],
+  "answers": [
+    {
+      "model": "2B",
+      "id": "Q01",
+      "language": "English",
+      "question": "How can a small bakery reduce daily food waste without running out of popular items?",
+      "answer": "Reducing food waste in a small bakery without sacrificing sales is all about **strategic inventory management** and **flexible menu planning**. The goal is to keep popular items in stock while ensuring you never run out of anything that might sell well.\n\nHere is a comprehensive strategy tailored for a small bakery:\n\n### 1. Master the \"Sell-By\" and \"Best-By\" Dates\nThis is the most common cause of waste. Small bakeries often buy large quantities of flour, sugar, or bulk ingredients and forget to track expiration dates.\n*   **The Rule:** Never sell past the \"Best-By\" date. If a product is past its date, it is not just bad for you; it is a liability for your customers.\n*   **The Fix:** Implement a strict \"First-In, First-Out\" (FIFO) system. When you restock, always put the newest items on the shelf first.\n*   **The Hack:** Create a \"Sell-Through\" calendar. If you know a specific batch of cookies will sell out in 3 days, order a smaller quantity of that specific dough or ingredient immediately to avoid the risk of spoilage.\n\n### 2. Implement a \"Menu Rotation\" System\nInstead of having a static menu where items sit on the shelf for weeks, rotate your offerings daily or weekly.\n*   **Daily Swaps:** If you sell out of a popular item (e.g., chocolate chip",
+      "time_s": 13.3,
+      "new_tokens": 300,
+      "tokens_per_s": 22.6,
+      "hit_length_limit": true
+    },
+    {
+      "model": "2B",
+      "id": "Q02",
+      "language": "English",
+      "question": "Write a polite reply to a customer who says their order arrived two days late.",
+      "answer": "Subject: Update on your recent order #[Order Number]\n\nDear [Customer Name],\n\nThank you for reaching out and for your patience regarding the delivery of your order.\n\nI am writing to confirm that your order #[Order Number] has indeed arrived. We sincerely apologize for the delay and understand how this inconvenience may have impacted your plans.\n\nWe have already shipped a replacement unit to your address and will have it delivered within the next [Number] business days. You can track the replacement shipment here: [Tracking Link].\n\nWe are committed to making this right and will ensure your next order is delivered on time. If you have any further questions or need additional assistance, please don't hesitate to contact us directly.\n\nThank you for your understanding.\n\nSincerely,\n\n[Your Name]  \n[Your Title]  \n[Company Name]",
+      "time_s": 7.63,
+      "new_tokens": 173,
+      "tokens_per_s": 22.7,
+      "hit_length_limit": false
+    },
+    {
+      "model": "2B",
+      "id": "Q03",
+      "language": "English",
+      "question": "A shop buys an item for Rs 800 and sells it for Rs 1,000. What are the markup and the profit margin?",
+      "answer": "To find the markup and profit margin, we need to calculate the cost price, selling price, and then apply the relevant formulas.\n\n### 1. Identify the Given Values\n*   **Cost Price (CP):** Rs 800\n*   **Selling Price (SP):** Rs 1,000\n\n### 2. Calculate the Markup\nThe markup is the difference between the selling price and the cost price. It represents the amount added to the cost to reach the selling price.\n\n$$ \\text{Markup} = \\text{Selling Price} - \\text{Cost Price} $$\n$$ \\text{Markup} = 1,000 - 800 = \\text{Rs } 200 $$\n\n### 3. Calculate the Profit Margin\nThe profit margin is the percentage profit expressed as a fraction of the cost price. It is calculated using the formula:\n\n$$ \\text{Profit Margin} = \\left( \\frac{\\text{Profit}}{\\text{Cost Price}} \\right) \\times 100 $$\n\nFirst, determine the profit:\n$$ \\text{Profit} = \\text{Selling Price} - \\text{Cost Price} = 1,000 - 800 = \\text{Rs } 200 $$\n\nNow, calculate the percentage:\n$$ \\text{Profit Margin} = \\left( \\frac{20",
+      "time_s": 13.25,
+      "new_tokens": 300,
+      "tokens_per_s": 22.6,
+      "hit_length_limit": true
+    },
+    {
+      "model": "2B",
+      "id": "Q04",
+      "language": "English",
+      "question": "Give three low-cost marketing ideas for a new private school.",
+      "answer": "Here are three low-cost marketing ideas tailored for a new private school, focusing on leveraging existing assets and community engagement rather than expensive advertising:\n\n### 1. The \"Open House\" with a Twist: The \"Day in the Life\" Tour\nInstead of a traditional, expensive event where parents pay to watch a school play or see a tour, host a **free, interactive \"Day in the Life\" tour** on a specific day of the week (e.g., every Tuesday).\n*   **How it works:** Invite parents to walk through the school grounds, meet the staff, and visit the library or science lab. However, instead of just showing the facilities, ask them to take a photo of a specific activity (e.g., \"What did your child do in the library today?\") and submit it via a simple Google Form or a dedicated social media hashtag.\n*   **Why it's low-cost:** It requires no venue rental or production crew. It turns passive visitors into active participants who feel a sense of ownership and community.\n*   **The Hook:** Offer a small incentive, such as a \"Welcome Kit\" (a branded notebook, a pen, or a small gift) for parents who submit the best photo, or simply provide a digital certificate of appreciation.\n\n### 2. Strategic \"Parent Ambassador\" Referral Program\nPrivate schools often struggle to reach families who are already in the decision-making phase. Instead of paying for ads, recruit **current",
+      "time_s": 13.27,
+      "new_tokens": 300,
+      "tokens_per_s": 22.6,
+      "hit_length_limit": true
+    },
+    {
+      "model": "2B",
+      "id": "Q05",
+      "language": "Roman Urdu",
+      "question": "Meri kapron ki dukaan hai, online sales kaise shuru karun?",
+      "answer": "Kapron ki dukaan online sales shuru karne ka ek bahut hi behtareen idea hai, kyunki kapron (nylon) material kaam karta hai, isliye wo **washable, durable, aur versatile** hoti hai. Isliye aapko apni dukaan ko \"Home & Kitchen\" ya \"Laundry & Cleaning\" category mein launch karna padega.\n\nNiche maine step-by-step guide di hai ki aap online sales shuru karne ke liye kya karna chahiye:\n\n### 1. Apni Product List (Inventory) Banayein\nKapron ki dukaan ke liye aapko alag-alag types ka inventory chahiye hoga. Aap in categories ko cover karein:\n*   **Laundry Items:** T-shirts, jeans, underwear, socks, pillowcases.\n*   **Cleaning Supplies:** Detergent, fabric softener, stain remover, cleaning cloths.\n*   **Home Decor:** Curtains, tablecloths, bedspreads, placemats.\n*   **Accessories:** Bags, wallets, phone cases, shoe covers.\n*   **Specialty:** Baby clothes, sports gear, or specific brands (jaise Nike, Adidas, ya generic brands).\n\n### 2. Branding aur Website Design\nAapko ek professional website ya strong social media presence chahiye",
+      "time_s": 13.31,
+      "new_tokens": 300,
+      "tokens_per_s": 22.5,
+      "hit_length_limit": true
+    },
+    {
+      "model": "2B",
+      "id": "Q06",
+      "language": "Roman Urdu",
+      "question": "Customer udhaar wapas nahi kar raha, usay izzat se yaad dilane ka message likh dein.",
+      "answer": "Yahan kuch alag-alag tareeqay se aap customer ko message kar sakte hain, aap apni pasand aur customer ke relationship ke hisaab se choose kar sakte hain:\n\n### Option 1: Emotional aur Warm (Sabse Best)\nIs message mein hum customer ki madad ki koshish ki baat karte hain aur unhe bhi izzat se yaad dilate hain.\n\n> \"Aapka customer udhaar wapas nahi kar raha, isliye hum sabko izzat se yaad dilane ki koshish kar rahe hain. Hum aapki madad karne ka matlab hai ki hum aapki khushi aur apni izzat ka khayal rakhte hain. Aapki khushi humari sabse badi khushi hai. Aapko humari izzat se yaad dilane ka matlab hai ki hum aapki madad karne ka khatam nahi kar rahe. Aapki khushi humari sabse badi khushi hai.\"\n\n### Option 2: Professional aur Concise\nAgar aap formal tone chahte hain, toh yeh message use karein.\n\n> \"Customer udhaar wapas nahi kar raha, isliye hum aapko izzat se yaad dilane ka message bhej rahe hain.",
+      "time_s": 13.29,
+      "new_tokens": 300,
+      "tokens_per_s": 22.6,
+      "hit_length_limit": true
+    },
+    {
+      "model": "2B",
+      "id": "Q07",
+      "language": "Roman Urdu",
+      "question": "Restaurant ka kharcha kam karne ke teen tareeqe batayein.",
+      "answer": "Restaurant ka kharcha kam karne ke liye aap in teen tareeqon ko apni strategy mein integrate kar sakte hain:\n\n1.  **Menu Optimization aur Cost Control:**\n    Sabse pehle, aapke menu ko review karein. Kuch ingredients ya dishes ka cost zyada ho sakta hai. Iske liye aap in cheezon ko dhyan se dekhein:\n    *   **Ingredient Quality:** Zyada quality ka ingredient use karein jo aapke taste ke liye accha ho, lekin price mein thoda compromise karein.\n    *   **Menu Engineering:** \"High Margin\" dishes banayein jo aapke restaurant ke liye profit generate karein, aur \"Low Margin\" dishes ko kam ya nahi banayein.\n    *   **Waste Management:** Ingredients ko sahi tarah se use karein taaki kuch nahi jaye (waste), jo kharcha kam karega.\n\n2.  **Operational Efficiency aur Staff Management:**\n    Restaurant ka kaam sirf chef ke paas nahi hai, balki sabhi staff ke paas bhi kaam hota hai.\n    *   **Staff Training:** Employees ko efficient karne ke liye training dein taaki wo zyada kaam kar sakein aur zyada mistakes na karein.\n    *   **Shift",
+      "time_s": 13.3,
+      "new_tokens": 300,
+      "tokens_per_s": 22.6,
+      "hit_length_limit": true
+    },
+    {
+      "model": "2B",
+      "id": "Q08",
+      "language": "Urdu",
+      "question": "چھوٹے کاروبار کے لیے ماہانہ بجٹ کیسے بنایا جائے؟",
+      "answer": "چھوٹے کاروبار کے لیے ماہانہ بجٹ بنانا ایک بہت ضروری کام ہے، کیونکہ یہ آپ کے کسٹمرز، مواد، انعامات اور عملے کی ضروریات کو سمجھنے کا ذریعہ ہے۔ ایک بہترین بجٹ بنانے کے لیے آپ کو درج ذیل مراحل اور نکات پر غور کرنا چاہیے:\n\n### 1. بجٹ کی بنیادی قسمیں سمجھیں\nسب سے پہلے یہ سمجھنا ضروری ہے کہ آپ کے کاروبار کی بنیادی ضروریات کیا ہیں:\n*   **تعمیری بجٹ (Operating Budget):** یہ وہ رقم ہے جو آپ کے روزمرہ کے کاموں (کسٹمریز، مواد، انعامات، عملے) کے لیے لگائی جاتی ہے۔\n*   **انعاماتی بجٹ (Capital Budget):** یہ وہ رقم ہے جو آپ کے لیے ایک بار لگائی جاتی ہے تاکہ آپ کو نئے آلات، سیٹنگز یا گھریلو کاموں کے لیے مواد لے سکیں۔\n*   **تقسیم:** عام طور پر ماہانہ بجٹ میں **تعمیری بجٹ** کا 80% سے زیادہ حصہ لگایا جاتا ہے، جبکہ انعاماتی بجٹ کا",
+      "time_s": 13.37,
+      "new_tokens": 300,
+      "tokens_per_s": 22.4,
+      "hit_length_limit": true
+    },
+    {
+      "model": "2B",
+      "id": "Q09",
+      "language": "Urdu",
+      "question": "گاہکوں کو دوبارہ اپنی دکان پر لانے کے تین طریقے بتائیں۔",
+      "answer": "گاہکوں کو دوبارہ اپنی دکان پر لانے کے لیے آپ کچھ مؤثر اور عملی طریقے اپنا سکتے ہیں، جو کہ گاہکوں کی ضروریات کو پورا کرتے ہیں اور انہیں دوبارہ متوجہ کرتے ہیں:\n\n1. **ایکشن اور پروفیشنل ڈیزائن (Action & Professional Design)**\n   *   **ایکشن:** دکان کے اندر یا بیرون سے کسی بھی چیز کو دیکھنے کے لیے ایک واضح اور جذباتی \"Call to Action\" (CTA) شامل کریں۔ مثال کے طور پر، ایک بڑا اور واضح \"Call to Action\" ٹیکسٹ، ایک خوبصورت تصویر، یا ایک بڑا \"Call to Action\" بٹن (جیسے \"سب سے زیادہ خریدنے والے 10 گاہکوں کو دیکھیں\") استعمال کریں۔\n   *   **پروفیشنل ڈیزائن:** دکان کی ویب سائٹ یا فیس بک پیج کی تصاویر اور رنگوں کو ایک ہی طرح کی نظر آفریندہ (Consistent) اور جذباتی بنائیں تاکہ گاہک کو فوری طور پر متوجہ ہو۔\n\n2. **گاہک کی ضروریات کو پورا کریں (Solving Customer Needs)**",
+      "time_s": 13.56,
+      "new_tokens": 300,
+      "tokens_per_s": 22.1,
+      "hit_length_limit": true
+    },
+    {
+      "model": "2B",
+      "id": "Q10",
+      "language": "Urdu",
+      "question": "نئے ملازم کے لیے خوش آمدید کا ایک مختصر پیغام لکھیں۔",
+      "answer": "**نئے ملازم!**\n\nآپ کی خوش آمدید! ہمیں خوشی ہوئی کہ آپ نے ہمیں ملازمین کے طور پر شامل کیا ہے۔ ہم آپ کی موجودگی سے بہت خوش ہیں اور آپ کی کامیابی کا انتظار کر رہے ہیں۔\n\nآپ کی پہلی کوشش ہماری کامیابی کا حصہ بنے۔ ہم آپ کی مدد کریں گے تاکہ آپ اپنی بہترین کامیابی حاصل کر سکیں۔\n\n**مہربان ہوں!**",
+      "time_s": 5.09,
+      "new_tokens": 115,
+      "tokens_per_s": 22.6,
+      "hit_length_limit": false
+    },
+    {
+      "model": "4B",
+      "id": "Q01",
+      "language": "English",
+      "question": "How can a small bakery reduce daily food waste without running out of popular items?",
+      "answer": "Reducing food waste in a small bakery while maintaining inventory levels for popular items requires a delicate balance between **demand forecasting**, **operational efficiency**, and **strategic waste management**.\n\nHere is a comprehensive strategy tailored for a small bakery:\n\n### 1. Master Demand Forecasting\nThe most effective way to prevent waste is to bake only what is likely to be sold.\n*   **Analyze Sales Data**: Review the past 3–6 months of sales data to identify trends. Are certain items seasonal? Do they sell more on weekends?\n*   **Implement a \"Bake-Forward\" System**: Instead of baking everything at once, bake items 2–3 days in advance based on historical data, then adjust daily based on actual sales from the previous day.\n*   **The \"Popularity\" Buffer**: For your top-selling items, keep a slightly higher safety stock (e.g., 10–15% extra) to avoid stockouts, but strictly monitor the expiration window. If the safety stock isn't moving, reduce the next day's batch immediately.\n\n### 2. Optimize Production Schedules\nSmall bakeries often suffer from \"batching,\" where they make too much of one item to save time, leading to spoilage.\n*   **Just-in-Time (JIT) Baking**: Try to bake items closer to the opening time rather than overnight. This reduces the time items sit on the shelf before being sold",
+      "time_s": 18.04,
+      "new_tokens": 300,
+      "tokens_per_s": 16.6,
+      "hit_length_limit": true
+    },
+    {
+      "model": "4B",
+      "id": "Q02",
+      "language": "English",
+      "question": "Write a polite reply to a customer who says their order arrived two days late.",
+      "answer": "Subject: Regarding your recent order [Order Number]\n\nDear [Customer Name],\n\nThank you for reaching out to us. I sincerely apologize that your order arrived two days later than expected. We understand how important timely delivery is, and I regret that we failed to meet your expectations.\n\nI have immediately checked with our logistics team to see what caused the delay. While we are currently investigating the specific reason, I want to assure you that we are taking steps to ensure this does not happen again.\n\nTo make this right, I would like to offer you [one of the following options: a discount on your next purchase / a small gift card / free expedited shipping on your next order]. Please let me know which option you prefer, or if there is anything else I can do to assist you today.\n\nWe truly value your business and appreciate your patience. If you have any further questions or concerns, please do not hesitate to reply to this email.\n\nWarm regards,\n\n[Your Name]  \n[Your Title]  \n[Company Name]",
+      "time_s": 12.9,
+      "new_tokens": 215,
+      "tokens_per_s": 16.7,
+      "hit_length_limit": false
+    },
+    {
+      "model": "4B",
+      "id": "Q03",
+      "language": "English",
+      "question": "A shop buys an item for Rs 800 and sells it for Rs 1,000. What are the markup and the profit margin?",
+      "answer": "To find the markup and the profit margin, we first need to identify the cost price ($CP$) and the selling price ($SP$).\n\n*   **Cost Price ($CP$):** Rs 800\n*   **Selling Price ($SP$):** Rs 1,000\n\n### 1. Calculate the Markup\nThe markup is the difference between the selling price and the cost price. It represents the absolute amount added to the cost to determine the selling price.\n\n$$ \\text{Markup} = SP - CP $$\n$$ \\text{Markup} = 1000 - 800 = \\text{Rs } 200 $$\n\n### 2. Calculate the Profit Margin\nThe profit margin (also known as the profit percentage) is calculated based on the **Cost Price**. It shows how much profit is made as a percentage of the cost.\n\n$$ \\text{Profit Margin} = \\left( \\frac{\\text{Markup}}{CP} \\right) \\times 100 $$\n$$ \\text{Profit Margin} = \\left( \\frac{200}{800} \\right) \\times 100 $$\n$$ \\text{Profit Margin} = 0.25 \\times 100 = 25\\% $$\n\n*(Note: If the question implied \"Margin\" in the context of retail where it is calculated on the Selling",
+      "time_s": 18.09,
+      "new_tokens": 300,
+      "tokens_per_s": 16.6,
+      "hit_length_limit": true
+    },
+    {
+      "model": "4B",
+      "id": "Q04",
+      "language": "English",
+      "question": "Give three low-cost marketing ideas for a new private school.",
+      "answer": "Launching a private school is a significant investment, and while the initial costs are high, the marketing phase can be lean if you focus on community engagement and strategic partnerships rather than expensive advertising.\n\nHere are three low-cost marketing ideas tailored for a new private school:\n\n### 1. The \"Open House\" Experience (Hyper-Local & Community-Driven)\nInstead of relying on paid digital ads, leverage the power of word-of-mouth by transforming your open house into a highly interactive, community-focused event.\n*   **How to execute:** Partner with local businesses (coffee shops, bakeries, gyms) to offer free refreshments or discounts to families who attend. Create a \"family-friendly\" atmosphere where parents can see the facilities, meet the teachers, and try out the curriculum.\n*   **The Low-Cost Angle:** You save on production costs by using existing community resources. The goal is to make the event so engaging that attendees feel a genuine connection to the school's mission, turning them into advocates who will refer other families.\n*   **Bonus:** Record these events (with permission) and share short, authentic clips on social media to reach parents who couldn't attend in person.\n\n### 2. Strategic \"Parent Ambassador\" Program\nRecruit current parents of students already enrolled in your school to become informal brand ambassadors. They are your most credible and cost-effective marketers.\n*   **How to execute:** Offer a small incentive (such as a gift",
+      "time_s": 17.95,
+      "new_tokens": 300,
+      "tokens_per_s": 16.7,
+      "hit_length_limit": true
+    },
+    {
+      "model": "4B",
+      "id": "Q05",
+      "language": "Roman Urdu",
+      "question": "Meri kapron ki dukaan hai, online sales kaise shuru karun?",
+      "answer": "Kapron ki dukaan se online business shuru karna ek bahut hi behtareen faisla hai, khaaskar ab jab log online shopping par zyada depend ho rahe hain. Kapra (Fabric) ek aisa product hai jisme **quality, texture aur color** ka khaas darja hai, jo online dikhane mein thoda challenge ho sakta hai, lekin sahi strategy se aap isse aasani se handle kar sakte hain.\n\nYahan ek step-by-step guide hai jo aapko online sales shuru karne mein madad karegi:\n\n### 1. Apni Dukaan ki Inventory aur Quality Check Karein\nOnline par log sirf photo dekh kar khareedte hain, haath nahi lagate. Isliye:\n*   **High-Quality Photos:** Har kapre ki ek acchi, bright aur clear photo lein. Kapre ki texture (jaise cotton ki roughness ya silk ki sheen) dikhne ke liye lighting ka dhyan rakhein.\n*   **Video Content:** Agar possible ho toh kapre ko close-up se dikhane wala video bhi banayein taake customer feel kar sake.\n*   **Size Chart:** Kapron ke liye size chart bahut zaroori hai. Har size ka exact measurement (inch ya cm mein) list karein",
+      "time_s": 17.99,
+      "new_tokens": 300,
+      "tokens_per_s": 16.7,
+      "hit_length_limit": true
+    },
+    {
+      "model": "4B",
+      "id": "Q06",
+      "language": "Roman Urdu",
+      "question": "Customer udhaar wapas nahi kar raha, usay izzat se yaad dilane ka message likh dein.",
+      "answer": "यहाँ कुछ विभिन्न स्टाइल में मैसेज दिए गए हैं, जिन्हें आप अपनी पसंद और रिश्ते के हिसाब से चुन सकते हैं। इनमें 'इज़्ज़त' (respect) और 'दयालुता' (kindness) का ध्यान रखा गया है ताकि ग्राहक को जल्द ही उधार वापस करने के लिए प्रेरित किया जा सके।\n\n### विकल्प 1: बहुत ही नरम और दोस्ताना (Best for close relationships)\n\"नमस्ते [ग्राहक का नाम] जी,\nआशा है आप और आपका परिवार स्वस्थ और खुश हैं। मैंने देखा कि आपका उधार अभी तक वापस नहीं हुआ है। मैं जानता हूँ कि आपकी जेब में कभी-कभी तंगी आ सकती है, इसलिए मैं इसे लेकर बहुत चिंता नहीं करता। बस एक बार आपसे विनम्रता से विनती है कि कृपया जल्द से जल्द उधार वापस करें। आपकी मदद हमारे लिए बहुत बड़ी होगी। धन्यवाद।\"\n\n### विकल्प 2: औपचारिक लेकिन दयालु (Professional yet Kind)\n\"सलाम/नमस्ते [ग्राहक",
+      "time_s": 18.0,
+      "new_tokens": 300,
+      "tokens_per_s": 16.7,
+      "hit_length_limit": true
+    },
+    {
+      "model": "4B",
+      "id": "Q07",
+      "language": "Roman Urdu",
+      "question": "Restaurant ka kharcha kam karne ke teen tareeqe batayein.",
+      "answer": "Restaurant ke kharcha kam karne ke liye kuch asardaar tareeqe yeh hain:\n\n**1. Supply Chain aur Sourcing par control:**\nSabse pehle, apne suppliers ke sath baat karein. Local market se direct khareedari karein taake middlemen ki margin kam ho jaye. Ingredients ko bulk mein khareed kar store karein (jaise vegetables ya spices) taake price mein fluctuation ka asar na pade. Saath hi, waste kam karne ke liye inventory management system use karein aur kharab hone wale items ko turant use kar lein.\n\n**2. Menu Optimization aur Cost Control:**\nApne menu ko review karein aur un items ko hata dein jo profit margin kam dete hain ya preparation mein zyada time lete hain. Ingredients ko smart tareeqe se mix karein (jaise ek hi vegetable se multiple dishes banayein) taake cost effective rahe. Saath hi, food cost percentage ko target level (usually 25-30%) par rakhein aur daily tracking karein.\n\n**3. Operational Efficiency aur Energy Saving:**\nRestaurant ki operations ko optimize karein. Kitchen mein waste kam karne ke liye standard recipes banayein aur staff training karein taake preparation mein time aur material waste na ho. Electricity aur gas",
+      "time_s": 18.05,
+      "new_tokens": 300,
+      "tokens_per_s": 16.6,
+      "hit_length_limit": true
+    },
+    {
+      "model": "4B",
+      "id": "Q08",
+      "language": "Urdu",
+      "question": "چھوٹے کاروبار کے لیے ماہانہ بجٹ کیسے بنایا جائے؟",
+      "answer": "چھوٹے کاروبار (Small Business) کے لیے ماہانہ بجٹ بنانا کامیابی کا پہلا اور سب سے اہم قدم ہے۔ ایک درست بجٹ آپ کو یہ سمجھنے میں مدد دیتا ہے کہ آپ کے پاس کتنا پیسہ ہے، کتنا خرچ ہو رہا ہے اور کتنا منافع ہو رہا ہے۔\n\nیہاں ایک مرحلہ وار گائیڈ دی گئی ہے کہ آپ اپنا ماہانہ بجٹ کیسے بنائیں:\n\n### 1. آمدنی کا تعین کریں (Revenue Estimation)\nبجٹ بنانے سے پہلے یہ واضح کر لیں کہ آپ کا کاروبار کتنا کماتا ہے۔\n*   **حقیقی آمدنی:** صرف فروخت کی رقم نہیں، بلکہ اصل منافع (Net Profit) دیکھیں۔\n*   **پیش گوئی:** اگر کاروبار نیا ہے، تو گزشتہ سال کے ڈیٹا یا مارکیٹ کی تحقیق کے ذریعے ماہانہ آمدنی کا ایک معقول تخمینہ لگائیں۔\n*   **تغییرات کا حساب:** یاد رکھیں کہ آمدنی میں کمی یا اضافہ ہو سکتا ہے، اس لیے بجٹ میں 10-15٪ کی کمی کی گنج",
+      "time_s": 17.92,
+      "new_tokens": 300,
+      "tokens_per_s": 16.7,
+      "hit_length_limit": true
+    },
+    {
+      "model": "4B",
+      "id": "Q09",
+      "language": "Urdu",
+      "question": "گاہکوں کو دوبارہ اپنی دکان پر لانے کے تین طریقے بتائیں۔",
+      "answer": "گاہکوں کو دوبارہ اپنی دکان پر لانے کے لیے تین مؤثر طریقے درج ذیل ہیں:\n\n**1. ذاتی اور ذاتی رابطہ (Personal Touch & Direct Communication)**\nگاہکوں کو دیکھ کر ان کی یاد آنے کا سب سے بہترین طریقہ ان سے براہ راست بات کرنا ہے۔ اگر آپ نے ان سے کوئی مسئلہ حل کیا ہے یا ان کی شکایت کا جواب دیا ہے، تو ایک چھوٹا سا فون کال یا پیغام بھیج کر پوچھیں کہ \"کیا آپ ہمیں دوبارہ دیکھنا چاہیں گے؟\" یا \"کیا ہم آپ کی مدد کے لیے کچھ کر سکتے ہیں؟\"۔ ذاتی بات چیت میں گاہک کو احساس ہوتا ہے کہ ان کی بات پر عمل درآمد کیا گیا ہے، جس سے ان کا اعتماد واپس آتا ہے۔\n\n**2. خصوصی پیشکش یا \"Welcome Back\" ڈسکاؤنٹ**\nگاہکوں کو واپس آنے کی ترغیب دینے کے لیے ایک محدود مدت کے لیے خصوصی آفر پیش کریں۔ مثال کے طور پر، \"پہلی بار واپس آنے والے گاہکوں کے لیے 10% ڈسکاؤنٹ\" یا \"مفت اضافی سروس",
+      "time_s": 18.08,
+      "new_tokens": 300,
+      "tokens_per_s": 16.6,
+      "hit_length_limit": true
+    },
+    {
+      "model": "4B",
+      "id": "Q10",
+      "language": "Urdu",
+      "question": "نئے ملازم کے لیے خوش آمدید کا ایک مختصر پیغام لکھیں۔",
+      "answer": "**خوش آمدید!**\n\nآپ کا ہم ٹیم کا ایک اہم حصہ بننے کا موقع حاصل ہوا ہے۔ آپ کی مہارت اور مثبت رویے کی وجہ سے ہمیں بہت خوشی ہوگی۔\n\nآپ کے لیے کچھ دنوں میں کوئی بھی مدد یا رہنمائی کی ضرورت ہو تو ہم ہمیشہ موجود رہیں گے۔ اپنی نئی جگہ پر کام شروع کرتے وقت کسی بھی رکاوٹ سے نہ ڈرتے، ہم آپ کی کامیابی کا دعاء کریں گے۔\n\nشکریہ کہ آپ نے ہمیں جوائن کیا!\n\n**ہماری ٹیم**",
+      "time_s": 9.08,
+      "new_tokens": 151,
+      "tokens_per_s": 16.6,
+      "hit_length_limit": false
+    }
+  ],
+  "temperature": [
+    {
+      "model": "2B",
+      "id": "Q02",
+      "temperature": 0.1,
+      "question": "Write a polite reply to a customer who says their order arrived two days late.",
+      "answer": "Subject: Update on your recent order #[Order Number]\n\nDear [Customer Name],\n\nThank you for reaching out and for your patience regarding the delay in your order.\n\nI am very sorry to hear that your package arrived two days late. We understand how this inconvenience can affect your plans, and we sincerely apologize for the disruption.\n\nWe have already initiated a full refund for the unused portion of your order and will issue a replacement item to your address as soon as it is ready. You can expect to receive the replacement within 3–5 business days.\n\nPlease let us know if you need any further assistance or if you have any other questions. We truly appreciate your understanding and hope to resolve this matter for you quickly.\n\nWarm regards,\n\n[Your Name]  \n[Your Title]  \n[Company Name]",
+      "time_s": 7.88,
+      "new_tokens": 169,
+      "tokens_per_s": 21.5,
+      "hit_length_limit": false
+    },
+    {
+      "model": "2B",
+      "id": "Q02",
+      "temperature": 1.2,
+      "question": "Write a polite reply to a customer who says their order arrived two days late.",
+      "answer": "Here are a few options for a polite reply, ranging from brief to more detailed. Choose the one that best fits your company's tone and preferred channel (email or instant messaging).\n\n### Option 1: Professional & Direct (Best for Email)\n**Subject:** Update regarding your order #[Order Number] – Delivered on time\n\nDear [Customer Name],\n\nI hope this message finds you well.\n\nThank you for reaching out. I am writing to sincerely apologize for the delay with your recent order (Order #[Order Number]). Unfortunately, the item shipped on [Shipment Date] actually arrived on the intended delivery window of [Actual Delivery Date], despite your notice.\n\nWe understand that this caused some inconvenience, and we regret that we failed to communicate the timeline better during the shipping process. Rest assured, we have successfully processed a refund for the unused portion of your shipment.\n\nIf you have any further questions or need a replacement immediately, please let us know, and we would be happy to assist.\n\nSincerely,\n\n[Your Name]\nCustomer Success / Support Team\n\n***\n\n### Option 2: Warm & Apologetic (Good for In-Store Returns)\n**Subject:** Sorry to hear this, [Order #] — We've sent it back for you!\n\nHi [Customer Name],\n\nI'm so sorry to hear that you received your order late by two days! This is frustrating, and I truly apologize for the inconvenience caused.",
+      "time_s": 13.61,
+      "new_tokens": 300,
+      "tokens_per_s": 22.1,
+      "hit_length_limit": true
+    },
+    {
+      "model": "2B",
+      "id": "Q05",
+      "temperature": 0.1,
+      "question": "Meri kapron ki dukaan hai, online sales kaise shuru karun?",
+      "answer": "Kapron ki dukaan online sales shuru karne ka ek bahut hi behtareen idea hai, kyunki kapron (nylon) material kaam karne mein lambi tarah mein lagta hai aur isliye logon ko isse bahut zyada demand hoti hai.\n\nNiche diye gaye steps ko follow karke aap apni dukaan ko online sales ke liye ready kar sakte hain:\n\n### 1. Apni Product aur Niche Identify Karein\nKapron ki dukaan mein aapko kuch specific categories select karne honge:\n*   **Kapron Bags:** Shopping bags, grocery bags, ya travel bags.\n*   **Kapron Mats:** Kitchen mats, yoga mats, ya cleaning mats.\n*   **Kapron Gloves:** Cleaning gloves, kitchen gloves, ya protective gloves.\n*   **Kapron Sheets:** Bed sheets, tablecloths, ya kitchen sheets.\n*   **Kapron Curtains:** Window curtains.\n\n**Tip:** Aapko ek specific category par focus karna chahiye taaki aapki website aur marketing kam ho.\n\n### 2. Online Store Setup (Website ya Platform)\nAapko do options mil sakte hain:\n*   **Option A: Shopify ya WooCommerce:** Agar aapko professional website chahiye jisme products, cart, payment gateway, aur shipping integration ho. Ye sab",
+      "time_s": 13.59,
+      "new_tokens": 300,
+      "tokens_per_s": 22.1,
+      "hit_length_limit": true
+    },
+    {
+      "model": "2B",
+      "id": "Q05",
+      "temperature": 1.2,
+      "question": "Meri kapron ki dukaan hai, online sales kaise shuru karun?",
+      "answer": "Kapron (Cotton/Poly blend) ko online shuru karna ek bohot acha faisla hai kyunki ye material aam taur par **casual wear, loungewear, pajamas, aur baby clothes** mein popular hota hai jo aaj kal ka demand hai.\n\nNiche diye gaye step-bystep guide follow karein taaki aapki kapron dukaan achi expand ho:\n\n### 1. Niche aur Audience Decide Karein (Focus Area)\nKapron ke uske quality aur style ke hisaab se in categories mein focus lagayein:\n*   **Casual Tees & T-Shirts:** Simple design, cotton blend texture ka focus.\n*   **Loungewear & Bedding:** Pajamas, pajama sets, blankets, covers for pillows/duvet. Ye category zyada bade traffic deti hai.\n*   **Baby Clothes:** Capron ka moisture-absorbent quality is liye perfect hai.\n*   **Athleisure:** Kurta pajamas, sweatbands, caps (aam taur par cotton kapron ke sath).\n*   **Gifting/Special Occasions:** Kaftans, scarves, kapde jo parties ya gifts ke liye use hote hain.\n\n### 2. Platform Selection Karein\nShuruat ke liye inme se ek platform pe focus karein:\n*",
+      "time_s": 13.59,
+      "new_tokens": 300,
+      "tokens_per_s": 22.1,
+      "hit_length_limit": true
+    },
+    {
+      "model": "2B",
+      "id": "Q09",
+      "temperature": 0.1,
+      "question": "گاہکوں کو دوبارہ اپنی دکان پر لانے کے تین طریقے بتائیں۔",
+      "answer": "گاہکوں کو دوبارہ اپنی دکان پر لانے کے لیے آپ کچھ مؤثر اور عملی طریقے اپنا سکتے ہیں، جو کہ گاہکوں کی ضروریات کو پورا کرتے ہیں اور انہیں دوبارہ متوجہ کرتے ہیں:\n\n1. **ایکشن اور تازگی (Action & Freshness)**\n   *   **نوٹس اور پوسٹرز:** دکان کے باہر یا داخلے کے راستے پر تیزاب (تازگی) اور تازہ ہونے والے نوٹس لگائیں۔ یہ گاہکوں کو یہ بتاتی ہیں کہ دکان تازہ ہے اور وہاں کچھ جدید چیزیں موجود ہیں۔\n   *   **پروڈکٹ کی تازگی:** دکان میں موجود تمام پروڈکٹس کو ٹریک کریں اور وہاں جہاں ممکن ہو اسے دوبارہ رکھیں یا اس کے ساتھ نوٹس لگائیں کہ یہ تازہ ہے۔ گاہکوں کو یہ سمجھنا چاہیے کہ وہاں کچھ چیزیں تازہ ہیں۔\n\n2. **گاہکوں کی ضروریات کو سمجھنا (Understanding Needs)**\n   *   **سوال پوچھنا:** دکان کے اندر یا با",
+      "time_s": 13.54,
+      "new_tokens": 300,
+      "tokens_per_s": 22.2,
+      "hit_length_limit": true
+    },
+    {
+      "model": "2B",
+      "id": "Q09",
+      "temperature": 1.2,
+      "question": "گاہکوں کو دوبارہ اپنی دکان پر لانے کے تین طریقے بتائیں۔",
+      "answer": "اپنی دکان پر دوبارہ گاہک لوگوں کی تلاش میں درج ذیل **ثانیوں میں** اداکارا بن سکتے ہیں:\n\n1.  **آن لائن سبسکرائبیشن (لینک دیواریں)**\n    اپنی ویب سائٹ، انستاگرام پیجز یا ٹوئٹر سسٹمز پر آسندہ رہائش کر سکتے ہیں اور وہاں اپنے نام اور آپ کے گاہکوں کے ناموں کو پبلش کروائیں۔ لوگ یہاں سے خود سے ہی گاہک کی فنی اطلاعات، رینٹ (اگر آپ اسٹوریج کا استعمال کر رہے ہو) یا کوئی خاص پیغام سیکھ سکتے ہیں۔ یہ ڈیٹا آپ کی دکان کے لیے بھی مفید ہو سکتا ہے تاکہ وہ کسی مخصوص ہاوسنگ کے ساتھ تعلق رکھیں۔\n\n2.  **سوشل میڈیا پر ڈیلنگ اور انٹرویو**\n    سوشل میڈیا پلیٹفرمز کو استعمال کرنے کی کوشش کریں تاکہ وہاں سے گاہک لوگوں کو تیز رفتار اور براؤزر پر آسان طریقے سے رابطہ کر کے سیکھ سکیں۔ جیسے ہی لوگ رابطہ کرتے ہیں، آپ انہیں",
+      "time_s": 13.61,
+      "new_tokens": 300,
+      "tokens_per_s": 22.0,
+      "hit_length_limit": true
+    },
+    {
+      "model": "4B",
+      "id": "Q02",
+      "temperature": 0.1,
+      "question": "Write a polite reply to a customer who says their order arrived two days late.",
+      "answer": "Subject: Regarding your recent order [Order Number]\n\nDear [Customer Name],\n\nThank you for reaching out to us. I sincerely apologize that your order arrived two days later than expected. We understand how important timely delivery is, and we regret any inconvenience this delay may have caused.\n\nPlease rest assured that we are already investigating the cause of this delay to ensure it does not happen again. In the meantime, we would like to offer you a [discount code / small gift / refund on shipping] as a gesture of our apology.\n\nIf you have any further questions or need assistance with your order, please do not hesitate to reply to this email. We are here to help.\n\nThank you for your patience and understanding.\n\nBest regards,\n\n[Your Name]  \n[Your Title]  \n[Company Name]",
+      "time_s": 10.28,
+      "new_tokens": 169,
+      "tokens_per_s": 16.4,
+      "hit_length_limit": false
+    },
+    {
+      "model": "4B",
+      "id": "Q02",
+      "temperature": 1.2,
+      "question": "Write a polite reply to a customer who says their order arrived two days late.",
+      "answer": "Subject: Regarding your recent order\n\nDear [Customer Name],\n\nThank you for reaching out. We sincerely apologize that your order arrived two days later than expected; we understand how disappointing it is to have delays in the delivery timeline.\n\nThis is not the experience we strive to provide for you. Please know that our team has immediately investigated the cause, and while we are sorry that this happened, we are taking the necessary steps to ensure this doesn't happen again.\n\nAs a token of our apologies, please contact us (insert email or call number) so we can discuss a replacement, reshipment, or a discount on your next purchase, whichever you prefer.\n\nWe value your patience and hope to earn your trust again soon.\n\nWarm regards,\n\n[Your Name]\n[Your Job Title]\n[Company Name]\n[Contact Information]",
+      "time_s": 10.79,
+      "new_tokens": 176,
+      "tokens_per_s": 16.3,
+      "hit_length_limit": false
+    },
+    {
+      "model": "4B",
+      "id": "Q05",
+      "temperature": 0.1,
+      "question": "Meri kapron ki dukaan hai, online sales kaise shuru karun?",
+      "answer": "Kapron ki dukaan se online business shuru karna ek bahut accha idea hai, khaaskar ab jab log online shopping par zyada depend ho rahe hain. Kapde (clothing) ka online business thoda competitive hai, lekin agar aap sahi strategy follow karenge, toh aap isme badhatar hasil kar sakte hain.\n\nYahan ek step-by-step guide hai jo aapko online sales shuru karne mein madad karegi:\n\n### 1. Apni Dukaan ki Inventory aur Branding Samjhein\nSabse pehle sochein ki aapke paas kya kapde hain?\n*   **Product Range:** Kya aap sirf sarees, shirts, jeans, ya seasonal wear bech rahe hain?\n*   **Quality:** Kapde ki quality kaisi hai? Online par customers ko \"feel\" nahi milta, isliye quality aur fabric ki details bahut zaroori hain.\n*   **Branding:** Kya aapke paas ek unique brand name hai? Agar nahi, toh ek accha naam aur logo banayein jo aapki dukaan ki personality ko represent kare.\n\n### 2. Professional Photos aur Descriptions\nOnline shopping mein customer sirf photo dekhta hai.\n*   **High-Quality Photos:** Har kapde ki clear",
+      "time_s": 18.42,
+      "new_tokens": 300,
+      "tokens_per_s": 16.3,
+      "hit_length_limit": true
+    },
+    {
+      "model": "4B",
+      "id": "Q05",
+      "temperature": 1.2,
+      "question": "Meri kapron ki dukaan hai, online sales kaise shuru karun?",
+      "answer": "Kapran ki kapron wale dukaan (clothing shop) ko online bechana aaj kal bahut asaan baat hai. Iske liye aapko bas smartphone aur basic internet connection chahiye hoga. Yahan step-by-step guide hai ki aap start kaise karenge:\n\n### 1. Apna Business Profile Tayyar Karein\nAgar online par bechna chahte hain, toh sabse pehle aapka \"Brand Identity\" bana lena zaroori hai.\n*   **Name:** Apne kapron ki ek acchi aur yaad rehne wali naam chunein.\n*   **Tagline:** Chote sa text dein jo bataye ki aapke kapron mein kya khas hai (jaise: *Fashionable, Comfortable, Best Prices*).\n*   **Logo/Social Media Handle:** Instagram aur Facebook ke liye ek consistent handle (e.g., @YourShopName) chunein.\n\n### 2. Quality Photos aur Videos Banayein (Sabse Zaroori)\nOnline shopping mein log sirf photo aur video se hi khareed kar baazir karte hain. Aapko photos thik se dikhani hogi.\n*   **Lighting:** Photo lene ke liye kisi chamakdar jahan ko le jayein jahan acchi roshni ho.",
+      "time_s": 18.7,
+      "new_tokens": 300,
+      "tokens_per_s": 16.0,
+      "hit_length_limit": true
+    },
+    {
+      "model": "4B",
+      "id": "Q09",
+      "temperature": 0.1,
+      "question": "گاہکوں کو دوبارہ اپنی دکان پر لانے کے تین طریقے بتائیں۔",
+      "answer": "گاہکوں کو دوبارہ اپنی دکان پر لانے کے لیے درج ذیل تین مؤثر طریقے اپنائے جا سکتے ہیں:\n\n**1. خصوصی \"واپسی\" (Welcome Back) آفر یا پیشکش**\nسب سے سادہ اور مؤثر طریقہ کسی خاص پیشکش کا اعلان کرنا ہے۔ آپ گاہکوں کو ایک ایسی آفر دے سکتے ہیں جو صرف ان کے لیے ہو، جیسے کہ:\n*   پہلی خریداری پر 10% ڈسکاؤنٹ۔\n*   مفت ڈیلیوری یا مفت ایک اضافی پروڈکٹ۔\n*   \"ہمارے پاس تھوڑا سا کچھ نہیں، آپ کو کچھ دینا ہے\" جیسی جذباتی پیغامات کے ساتھ ایک خاص کوڈ (جیسے WELCOME10) جو صرف ان پر لاگو ہو جو آخری 6 ماہ میں آئے تھے۔\n\n**2. ذاتی رابطہ اور یادداشت (Personal Touch)**\nآج کل لوگ ذاتی تعلق کو ترجیح دیتے ہیں۔ اگر آپ نے گاہک کی تاریخ خریداری (Purchase History) کا جائزہ لیا ہو، تو انہیں ایسے پروڈکٹس یا سروسز یاد دلائیں جو ان کی پہلے پسند",
+      "time_s": 18.32,
+      "new_tokens": 300,
+      "tokens_per_s": 16.4,
+      "hit_length_limit": true
+    },
+    {
+      "model": "4B",
+      "id": "Q09",
+      "temperature": 1.2,
+      "question": "گاہکوں کو دوبارہ اپنی دکان پر لانے کے تین طریقے بتائیں۔",
+      "answer": "گاہکوں کو دوبارہ اپنے دکان پر آنے پر متوجہ کرنا کامیاب انوکھوں تجزیے (Business Success) کا سب سے اہم کلید ہے۔ یہاں گاہکوں کو دوبارہ اپنی دکان پر آنے کے تین مؤثر طریقے بتائے گئے ہیں:\n\n### 1. ختم ہونے والا پروگرام کا استعمال (Loss Prevention Strategy)\nیہ طریقہ خاص طور پر اکیلے (Lone Shoppers) کے لیے کامیاب ہے۔ جب کوئی گاہک ایک بار دکان سے چلا جاتا ہے تو فوراً ایک اکر (One-time Offer) بھیجیں۔ اس آفر میں کوئی محدود امداد (Limited Offer) یا \"اسکرپٹ ڈسکاؤنٹ\" شامل کر دیں جو صرف وہی گاہک ملے گا جو ابھی اسے دکان پر آنے کا وعدہ کرے گا۔\n*   **کیا کریں؟** کہہ دیں کہ \"آئیے، اس پلان میں دسمبر مہینے کے تمام سسٹمز کو لٹکا دیں۔ اگر آپ آج آئے تو میں آپ کی فاریکس کے بکنگ سے پہلی فاریکس کی قیمت کو ختم کروں گا۔\"\n*   **فائدہ:** یہ اس بات کی",
+      "time_s": 18.2,
+      "new_tokens": 300,
+      "tokens_per_s": 16.5,
+      "hit_length_limit": true
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+﻿model,id,language,question,answer,time_s,new_tokens,tokens_per_s,hit_length_limit
+2B,Q01,English,How can a small bakery reduce daily food waste without running out of popular items?,"Reducing food waste in a small bakery without sacrificing sales is all about **strategic inventory management** and **flexible menu planning**. The goal is to keep popular items in stock while ensuring you never run out of anything that might sell well.
+
+Here is a comprehensive strategy tailored for a small bakery:
+
+### 1. Master the ""Sell-By"" and ""Best-By"" Dates
+This is the most common cause of waste. Small bakeries often buy large quantities of flour, sugar, or bulk ingredients and forget to track expiration dates.
+*   **The Rule:** Never sell past the ""Best-By"" date. If a product is past its date, it is not just bad for you; it is a liability for your customers.
+*   **The Fix:** Implement a strict ""First-In, First-Out"" (FIFO) system. When you restock, always put the newest items on the shelf first.
+*   **The Hack:** Create a ""Sell-Through"" calendar. If you know a specific batch of cookies will sell out in 3 days, order a smaller quantity of that specific dough or ingredient immediately to avoid the risk of spoilage.
+
+### 2. Implement a ""Menu Rotation"" System
+Instead of having a static menu where items sit on the shelf for weeks, rotate your offerings daily or weekly.
+*   **Daily Swaps:** If you sell out of a popular item (e.g., chocolate chip",13.3,300,22.6,True
+2B,Q02,English,Write a polite reply to a customer who says their order arrived two days late.,"Subject: Update on your recent order #[Order Number]
+
+Dear [Customer Name],
+
+Thank you for reaching out and for your patience regarding the delivery of your order.
+
+I am writing to confirm that your order #[Order Number] has indeed arrived. We sincerely apologize for the delay and understand how this inconvenience may have impacted your plans.
+
+We have already shipped a replacement unit to your address and will have it delivered within the next [Number] business days. You can track the replacement shipment here: [Tracking Link].
+
+We are committed to making this right and will ensure your next order is delivered on time. If you have any further questions or need additional assistance, please don't hesitate to contact us directly.
+
+Thank you for your understanding.
+
+Sincerely,
+
+[Your Name]  
+[Your Title]  
+[Company Name]",7.63,173,22.7,False
+2B,Q03,English,"A shop buys an item for Rs 800 and sells it for Rs 1,000. What are the markup and the profit margin?","To find the markup and profit margin, we need to calculate the cost price, selling price, and then apply the relevant formulas.
+
+### 1. Identify the Given Values
+*   **Cost Price (CP):** Rs 800
+*   **Selling Price (SP):** Rs 1,000
+
+### 2. Calculate the Markup
+The markup is the difference between the selling price and the cost price. It represents the amount added to the cost to reach the selling price.
+
+$$ \text{Markup} = \text{Selling Price} - \text{Cost Price} $$
+$$ \text{Markup} = 1,000 - 800 = \text{Rs } 200 $$
+
+### 3. Calculate the Profit Margin
+The profit margin is the percentage profit expressed as a fraction of the cost price. It is calculated using the formula:
+
+$$ \text{Profit Margin} = \left( \frac{\text{Profit}}{\text{Cost Price}} \right) \times 100 $$
+
+First, determine the profit:
+$$ \text{Profit} = \text{Selling Price} - \text{Cost Price} = 1,000 - 800 = \text{Rs } 200 $$
+
+Now, calculate the percentage:
+$$ \text{Profit Margin} = \left( \frac{20",13.25,300,22.6,True
+2B,Q04,English,Give three low-cost marketing ideas for a new private school.,"Here are three low-cost marketing ideas tailored for a new private school, focusing on leveraging existing assets and community engagement rather than expensive advertising:
+
+### 1. The ""Open House"" with a Twist: The ""Day in the Life"" Tour
+Instead of a traditional, expensive event where parents pay to watch a school play or see a tour, host a **free, interactive ""Day in the Life"" tour** on a specific day of the week (e.g., every Tuesday).
+*   **How it works:** Invite parents to walk through the school grounds, meet the staff, and visit the library or science lab. However, instead of just showing the facilities, ask them to take a photo of a specific activity (e.g., ""What did your child do in the library today?"") and submit it via a simple Google Form or a dedicated social media hashtag.
+*   **Why it's low-cost:** It requires no venue rental or production crew. It turns passive visitors into active participants who feel a sense of ownership and community.
+*   **The Hook:** Offer a small incentive, such as a ""Welcome Kit"" (a branded notebook, a pen, or a small gift) for parents who submit the best photo, or simply provide a digital certificate of appreciation.
+
+### 2. Strategic ""Parent Ambassador"" Referral Program
+Private schools often struggle to reach families who are already in the decision-making phase. Instead of paying for ads, recruit **current",13.27,300,22.6,True
+2B,Q05,Roman Urdu,"Meri kapron ki dukaan hai, online sales kaise shuru karun?","Kapron ki dukaan online sales shuru karne ka ek bahut hi behtareen idea hai, kyunki kapron (nylon) material kaam karta hai, isliye wo **washable, durable, aur versatile** hoti hai. Isliye aapko apni dukaan ko ""Home & Kitchen"" ya ""Laundry & Cleaning"" category mein launch karna padega.
+
+Niche maine step-by-step guide di hai ki aap online sales shuru karne ke liye kya karna chahiye:
+
+### 1. Apni Product List (Inventory) Banayein
+Kapron ki dukaan ke liye aapko alag-alag types ka inventory chahiye hoga. Aap in categories ko cover karein:
+*   **Laundry Items:** T-shirts, jeans, underwear, socks, pillowcases.
+*   **Cleaning Supplies:** Detergent, fabric softener, stain remover, cleaning cloths.
+*   **Home Decor:** Curtains, tablecloths, bedspreads, placemats.
+*   **Accessories:** Bags, wallets, phone cases, shoe covers.
+*   **Specialty:** Baby clothes, sports gear, or specific brands (jaise Nike, Adidas, ya generic brands).
+
+### 2. Branding aur Website Design
+Aapko ek professional website ya strong social media presence chahiye",13.31,300,22.5,True
+2B,Q06,Roman Urdu,"Customer udhaar wapas nahi kar raha, usay izzat se yaad dilane ka message likh dein.","Yahan kuch alag-alag tareeqay se aap customer ko message kar sakte hain, aap apni pasand aur customer ke relationship ke hisaab se choose kar sakte hain:
+
+### Option 1: Emotional aur Warm (Sabse Best)
+Is message mein hum customer ki madad ki koshish ki baat karte hain aur unhe bhi izzat se yaad dilate hain.
+
+> ""Aapka customer udhaar wapas nahi kar raha, isliye hum sabko izzat se yaad dilane ki koshish kar rahe hain. Hum aapki madad karne ka matlab hai ki hum aapki khushi aur apni izzat ka khayal rakhte hain. Aapki khushi humari sabse badi khushi hai. Aapko humari izzat se yaad dilane ka matlab hai ki hum aapki madad karne ka khatam nahi kar rahe. Aapki khushi humari sabse badi khushi hai.""
+
+### Option 2: Professional aur Concise
+Agar aap formal tone chahte hain, toh yeh message use karein.
+
+> ""Customer udhaar wapas nahi kar raha, isliye hum aapko izzat se yaad dilane ka message bhej rahe hain.",13.29,300,22.6,True
+2B,Q07,Roman Urdu,Restaurant ka kharcha kam karne ke teen tareeqe batayein.,"Restaurant ka kharcha kam karne ke liye aap in teen tareeqon ko apni strategy mein integrate kar sakte hain:
+
+1.  **Menu Optimization aur Cost Control:**
+    Sabse pehle, aapke menu ko review karein. Kuch ingredients ya dishes ka cost zyada ho sakta hai. Iske liye aap in cheezon ko dhyan se dekhein:
+    *   **Ingredient Quality:** Zyada quality ka ingredient use karein jo aapke taste ke liye accha ho, lekin price mein thoda compromise karein.
+    *   **Menu Engineering:** ""High Margin"" dishes banayein jo aapke restaurant ke liye profit generate karein, aur ""Low Margin"" dishes ko kam ya nahi banayein.
+    *   **Waste Management:** Ingredients ko sahi tarah se use karein taaki kuch nahi jaye (waste), jo kharcha kam karega.
+
+2.  **Operational Efficiency aur Staff Management:**
+    Restaurant ka kaam sirf chef ke paas nahi hai, balki sabhi staff ke paas bhi kaam hota hai.
+    *   **Staff Training:** Employees ko efficient karne ke liye training dein taaki wo zyada kaam kar sakein aur zyada mistakes na karein.
+    *   **Shift",13.3,300,22.6,True
+2B,Q08,Urdu,چھوٹے کاروبار کے لیے ماہانہ بجٹ کیسے بنایا جائے؟,"چھوٹے کاروبار کے لیے ماہانہ بجٹ بنانا ایک بہت ضروری کام ہے، کیونکہ یہ آپ کے کسٹمرز، مواد، انعامات اور عملے کی ضروریات کو سمجھنے کا ذریعہ ہے۔ ایک بہترین بجٹ بنانے کے لیے آپ کو درج ذیل مراحل اور نکات پر غور کرنا چاہیے:
+
+### 1. بجٹ کی بنیادی قسمیں سمجھیں
+سب سے پہلے یہ سمجھنا ضروری ہے کہ آپ کے کاروبار کی بنیادی ضروریات کیا ہیں:
+*   **تعمیری بجٹ (Operating Budget):** یہ وہ رقم ہے جو آپ کے روزمرہ کے کاموں (کسٹمریز، مواد، انعامات، عملے) کے لیے لگائی جاتی ہے۔
+*   **انعاماتی بجٹ (Capital Budget):** یہ وہ رقم ہے جو آپ کے لیے ایک بار لگائی جاتی ہے تاکہ آپ کو نئے آلات، سیٹنگز یا گھریلو کاموں کے لیے مواد لے سکیں۔
+*   **تقسیم:** عام طور پر ماہانہ بجٹ میں **تعمیری بجٹ** کا 80% سے زیادہ حصہ لگایا جاتا ہے، جبکہ انعاماتی بجٹ کا",13.37,300,22.4,True
+2B,Q09,Urdu,گاہکوں کو دوبارہ اپنی دکان پر لانے کے تین طریقے بتائیں۔,"گاہکوں کو دوبارہ اپنی دکان پر لانے کے لیے آپ کچھ مؤثر اور عملی طریقے اپنا سکتے ہیں، جو کہ گاہکوں کی ضروریات کو پورا کرتے ہیں اور انہیں دوبارہ متوجہ کرتے ہیں:
+
+1. **ایکشن اور پروفیشنل ڈیزائن (Action & Professional Design)**
+   *   **ایکشن:** دکان کے اندر یا بیرون سے کسی بھی چیز کو دیکھنے کے لیے ایک واضح اور جذباتی ""Call to Action"" (CTA) شامل کریں۔ مثال کے طور پر، ایک بڑا اور واضح ""Call to Action"" ٹیکسٹ، ایک خوبصورت تصویر، یا ایک بڑا ""Call to Action"" بٹن (جیسے ""سب سے زیادہ خریدنے والے 10 گاہکوں کو دیکھیں"") استعمال کریں۔
+   *   **پروفیشنل ڈیزائن:** دکان کی ویب سائٹ یا فیس بک پیج کی تصاویر اور رنگوں کو ایک ہی طرح کی نظر آفریندہ (Consistent) اور جذباتی بنائیں تاکہ گاہک کو فوری طور پر متوجہ ہو۔
+
+2. **گاہک کی ضروریات کو پورا کریں (Solving Customer Needs)**",13.56,300,22.1,True
+2B,Q10,Urdu,نئے ملازم کے لیے خوش آمدید کا ایک مختصر پیغام لکھیں۔,"**نئے ملازم!**
+
+آپ کی خوش آمدید! ہمیں خوشی ہوئی کہ آپ نے ہمیں ملازمین کے طور پر شامل کیا ہے۔ ہم آپ کی موجودگی سے بہت خوش ہیں اور آپ کی کامیابی کا انتظار کر رہے ہیں۔
+
+آپ کی پہلی کوشش ہماری کامیابی کا حصہ بنے۔ ہم آپ کی مدد کریں گے تاکہ آپ اپنی بہترین کامیابی حاصل کر سکیں۔
+
+**مہربان ہوں!**",5.09,115,22.6,False
+4B,Q01,English,How can a small bakery reduce daily food waste without running out of popular items?,"Reducing food waste in a small bakery while maintaining inventory levels for popular items requires a delicate balance between **demand forecasting**, **operational efficiency**, and **strategic waste management**.
+
+Here is a comprehensive strategy tailored for a small bakery:
+
+### 1. Master Demand Forecasting
+The most effective way to prevent waste is to bake only what is likely to be sold.
+*   **Analyze Sales Data**: Review the past 3–6 months of sales data to identify trends. Are certain items seasonal? Do they sell more on weekends?
+*   **Implement a ""Bake-Forward"" System**: Instead of baking everything at once, bake items 2–3 days in advance based on historical data, then adjust daily based on actual sales from the previous day.
+*   **The ""Popularity"" Buffer**: For your top-selling items, keep a slightly higher safety stock (e.g., 10–15% extra) to avoid stockouts, but strictly monitor the expiration window. If the safety stock isn't moving, reduce the next day's batch immediately.
+
+### 2. Optimize Production Schedules
+Small bakeries often suffer from ""batching,"" where they make too much of one item to save time, leading to spoilage.
+*   **Just-in-Time (JIT) Baking**: Try to bake items closer to the opening time rather than overnight. This reduces the time items sit on the shelf before being sold",18.04,300,16.6,True
+4B,Q02,English,Write a polite reply to a customer who says their order arrived two days late.,"Subject: Regarding your recent order [Order Number]
+
+Dear [Customer Name],
+
+Thank you for reaching out to us. I sincerely apologize that your order arrived two days later than expected. We understand how important timely delivery is, and I regret that we failed to meet your expectations.
+
+I have immediately checked with our logistics team to see what caused the delay. While we are currently investigating the specific reason, I want to assure you that we are taking steps to ensure this does not happen again.
+
+To make this right, I would like to offer you [one of the following options: a discount on your next purchase / a small gift card / free expedited shipping on your next order]. Please let me know which option you prefer, or if there is anything else I can do to assist you today.
+
+We truly value your business and appreciate your patience. If you have any further questions or concerns, please do not hesitate to reply to this email.
+
+Warm regards,
+
+[Your Name]  
+[Your Title]  
+[Company Name]",12.9,215,16.7,False
+4B,Q03,English,"A shop buys an item for Rs 800 and sells it for Rs 1,000. What are the markup and the profit margin?","To find the markup and the profit margin, we first need to identify the cost price ($CP$) and the selling price ($SP$).
+
+*   **Cost Price ($CP$):** Rs 800
+*   **Selling Price ($SP$):** Rs 1,000
+
+### 1. Calculate the Markup
+The markup is the difference between the selling price and the cost price. It represents the absolute amount added to the cost to determine the selling price.
+
+$$ \text{Markup} = SP - CP $$
+$$ \text{Markup} = 1000 - 800 = \text{Rs } 200 $$
+
+### 2. Calculate the Profit Margin
+The profit margin (also known as the profit percentage) is calculated based on the **Cost Price**. It shows how much profit is made as a percentage of the cost.
+
+$$ \text{Profit Margin} = \left( \frac{\text{Markup}}{CP} \right) \times 100 $$
+$$ \text{Profit Margin} = \left( \frac{200}{800} \right) \times 100 $$
+$$ \text{Profit Margin} = 0.25 \times 100 = 25\% $$
+
+*(Note: If the question implied ""Margin"" in the context of retail where it is calculated on the Selling",18.09,300,16.6,True
+4B,Q04,English,Give three low-cost marketing ideas for a new private school.,"Launching a private school is a significant investment, and while the initial costs are high, the marketing phase can be lean if you focus on community engagement and strategic partnerships rather than expensive advertising.
+
+Here are three low-cost marketing ideas tailored for a new private school:
+
+### 1. The ""Open House"" Experience (Hyper-Local & Community-Driven)
+Instead of relying on paid digital ads, leverage the power of word-of-mouth by transforming your open house into a highly interactive, community-focused event.
+*   **How to execute:** Partner with local businesses (coffee shops, bakeries, gyms) to offer free refreshments or discounts to families who attend. Create a ""family-friendly"" atmosphere where parents can see the facilities, meet the teachers, and try out the curriculum.
+*   **The Low-Cost Angle:** You save on production costs by using existing community resources. The goal is to make the event so engaging that attendees feel a genuine connection to the school's mission, turning them into advocates who will refer other families.
+*   **Bonus:** Record these events (with permission) and share short, authentic clips on social media to reach parents who couldn't attend in person.
+
+### 2. Strategic ""Parent Ambassador"" Program
+Recruit current parents of students already enrolled in your school to become informal brand ambassadors. They are your most credible and cost-effective marketers.
+*   **How to execute:** Offer a small incentive (such as a gift",17.95,300,16.7,True
+4B,Q05,Roman Urdu,"Meri kapron ki dukaan hai, online sales kaise shuru karun?","Kapron ki dukaan se online business shuru karna ek bahut hi behtareen faisla hai, khaaskar ab jab log online shopping par zyada depend ho rahe hain. Kapra (Fabric) ek aisa product hai jisme **quality, texture aur color** ka khaas darja hai, jo online dikhane mein thoda challenge ho sakta hai, lekin sahi strategy se aap isse aasani se handle kar sakte hain.
+
+Yahan ek step-by-step guide hai jo aapko online sales shuru karne mein madad karegi:
+
+### 1. Apni Dukaan ki Inventory aur Quality Check Karein
+Online par log sirf photo dekh kar khareedte hain, haath nahi lagate. Isliye:
+*   **High-Quality Photos:** Har kapre ki ek acchi, bright aur clear photo lein. Kapre ki texture (jaise cotton ki roughness ya silk ki sheen) dikhne ke liye lighting ka dhyan rakhein.
+*   **Video Content:** Agar possible ho toh kapre ko close-up se dikhane wala video bhi banayein taake customer feel kar sake.
+*   **Size Chart:** Kapron ke liye size chart bahut zaroori hai. Har size ka exact measurement (inch ya cm mein) list karein",17.99,300,16.7,True
+4B,Q06,Roman Urdu,"Customer udhaar wapas nahi kar raha, usay izzat se yaad dilane ka message likh dein.","यहाँ कुछ विभिन्न स्टाइल में मैसेज दिए गए हैं, जिन्हें आप अपनी पसंद और रिश्ते के हिसाब से चुन सकते हैं। इनमें 'इज़्ज़त' (respect) और 'दयालुता' (kindness) का ध्यान रखा गया है ताकि ग्राहक को जल्द ही उधार वापस करने के लिए प्रेरित किया जा सके।
+
+### विकल्प 1: बहुत ही नरम और दोस्ताना (Best for close relationships)
+""नमस्ते [ग्राहक का नाम] जी,
+आशा है आप और आपका परिवार स्वस्थ और खुश हैं। मैंने देखा कि आपका उधार अभी तक वापस नहीं हुआ है। मैं जानता हूँ कि आपकी जेब में कभी-कभी तंगी आ सकती है, इसलिए मैं इसे लेकर बहुत चिंता नहीं करता। बस एक बार आपसे विनम्रता से विनती है कि कृपया जल्द से जल्द उधार वापस करें। आपकी मदद हमारे लिए बहुत बड़ी होगी। धन्यवाद।""
+
+### विकल्प 2: औपचारिक लेकिन दयालु (Professional yet Kind)
+""सलाम/नमस्ते [ग्राहक",18.0,300,16.7,True
+4B,Q07,Roman Urdu,Restaurant ka kharcha kam karne ke teen tareeqe batayein.,"Restaurant ke kharcha kam karne ke liye kuch asardaar tareeqe yeh hain:
+
+**1. Supply Chain aur Sourcing par control:**
+Sabse pehle, apne suppliers ke sath baat karein. Local market se direct khareedari karein taake middlemen ki margin kam ho jaye. Ingredients ko bulk mein khareed kar store karein (jaise vegetables ya spices) taake price mein fluctuation ka asar na pade. Saath hi, waste kam karne ke liye inventory management system use karein aur kharab hone wale items ko turant use kar lein.
+
+**2. Menu Optimization aur Cost Control:**
+Apne menu ko review karein aur un items ko hata dein jo profit margin kam dete hain ya preparation mein zyada time lete hain. Ingredients ko smart tareeqe se mix karein (jaise ek hi vegetable se multiple dishes banayein) taake cost effective rahe. Saath hi, food cost percentage ko target level (usually 25-30%) par rakhein aur daily tracking karein.
+
+**3. Operational Efficiency aur Energy Saving:**
+Restaurant ki operations ko optimize karein. Kitchen mein waste kam karne ke liye standard recipes banayein aur staff training karein taake preparation mein time aur material waste na ho. Electricity aur gas",18.05,300,16.6,True
+4B,Q08,Urdu,چھوٹے کاروبار کے لیے ماہانہ بجٹ کیسے بنایا جائے؟,"چھوٹے کاروبار (Small Business) کے لیے ماہانہ بجٹ بنانا کامیابی کا پہلا اور سب سے اہم قدم ہے۔ ایک درست بجٹ آپ کو یہ سمجھنے میں مدد دیتا ہے کہ آپ کے پاس کتنا پیسہ ہے، کتنا خرچ ہو رہا ہے اور کتنا منافع ہو رہا ہے۔
+
+یہاں ایک مرحلہ وار گائیڈ دی گئی ہے کہ آپ اپنا ماہانہ بجٹ کیسے بنائیں:
+
+### 1. آمدنی کا تعین کریں (Revenue Estimation)
+بجٹ بنانے سے پہلے یہ واضح کر لیں کہ آپ کا کاروبار کتنا کماتا ہے۔
+*   **حقیقی آمدنی:** صرف فروخت کی رقم نہیں، بلکہ اصل منافع (Net Profit) دیکھیں۔
+*   **پیش گوئی:** اگر کاروبار نیا ہے، تو گزشتہ سال کے ڈیٹا یا مارکیٹ کی تحقیق کے ذریعے ماہانہ آمدنی کا ایک معقول تخمینہ لگائیں۔
+*   **تغییرات کا حساب:** یاد رکھیں کہ آمدنی میں کمی یا اضافہ ہو سکتا ہے، اس لیے بجٹ میں 10-15٪ کی کمی کی گنج",17.92,300,16.7,True
+4B,Q09,Urdu,گاہکوں کو دوبارہ اپنی دکان پر لانے کے تین طریقے بتائیں۔,"گاہکوں کو دوبارہ اپنی دکان پر لانے کے لیے تین مؤثر طریقے درج ذیل ہیں:
+
+**1. ذاتی اور ذاتی رابطہ (Personal Touch & Direct Communication)**
+گاہکوں کو دیکھ کر ان کی یاد آنے کا سب سے بہترین طریقہ ان سے براہ راست بات کرنا ہے۔ اگر آپ نے ان سے کوئی مسئلہ حل کیا ہے یا ان کی شکایت کا جواب دیا ہے، تو ایک چھوٹا سا فون کال یا پیغام بھیج کر پوچھیں کہ ""کیا آپ ہمیں دوبارہ دیکھنا چاہیں گے؟"" یا ""کیا ہم آپ کی مدد کے لیے کچھ کر سکتے ہیں؟""۔ ذاتی بات چیت میں گاہک کو احساس ہوتا ہے کہ ان کی بات پر عمل درآمد کیا گیا ہے، جس سے ان کا اعتماد واپس آتا ہے۔
+
+**2. خصوصی پیشکش یا ""Welcome Back"" ڈسکاؤنٹ**
+گاہکوں کو واپس آنے کی ترغیب دینے کے لیے ایک محدود مدت کے لیے خصوصی آفر پیش کریں۔ مثال کے طور پر، ""پہلی بار واپس آنے والے گاہکوں کے لیے 10% ڈسکاؤنٹ"" یا ""مفت اضافی سروس",18.08,300,16.6,True
+4B,Q10,Urdu,نئے ملازم کے لیے خوش آمدید کا ایک مختصر پیغام لکھیں۔,"**خوش آمدید!**
+
+آپ کا ہم ٹیم کا ایک اہم حصہ بننے کا موقع حاصل ہوا ہے۔ آپ کی مہارت اور مثبت رویے کی وجہ سے ہمیں بہت خوشی ہوگی۔
+
+آپ کے لیے کچھ دنوں میں کوئی بھی مدد یا رہنمائی کی ضرورت ہو تو ہم ہمیشہ موجود رہیں گے۔ اپنی نئی جگہ پر کام شروع کرتے وقت کسی بھی رکاوٹ سے نہ ڈرتے، ہم آپ کی کامیابی کا دعاء کریں گے۔
+
+شکریہ کہ آپ نے ہمیں جوائن کیا!
+
+**ہماری ٹیم**",9.08,151,16.6,False
