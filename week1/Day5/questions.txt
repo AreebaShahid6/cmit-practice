@@ -1,0 +1,25 @@
+ENGLISH
+1. What is the price of the black embroidered 3-piece suit?
+2. Do you offer cash on delivery in Lahore?
+3. How many days will delivery take to Karachi?
+4. Is this suit stitched or unstitched? Can I exchange the size if it does not fit?
+5. Can I pay through JazzCash or Easypaisa?
+6. How can I place an order?
+7. Is this maroon kurti available in a large size?
+
+ROMAN URDU
+8. Assalam o Alaikum, ye wala suit abhi available hai?
+9. Faisalabad ke liye delivery charges kitne hain?
+10. Mujhe medium size chahiye, mil jaye ga?
+11. Aap ne parcel bhej diya hai? Tracking number dein ge, ya hum track kar sakte hain?
+12. Payment advance karni hai ya COD hai?
+13. Is ki asli picture bhej dein ge please?
+14. Order confirm karne ke baad kitne din mein milega?
+
+URDU
+15. اس سوٹ کی قیمت کیا ہے؟
+16. کیا آپ کے پاس بڑا سائز موجود ہے؟
+17. ڈیلیوری میں کتنے دن لگیں گے؟
+18. کیا کیش آن ڈیلیوری کی سہولت موجود ہے؟
+19. اگر سوٹ خراب نکلے تو کیا تبدیل ہو جائے گا؟
+20. آرڈر کرنے کا طریقہ بتا دیں۔
